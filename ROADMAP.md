@@ -4,9 +4,9 @@
 This is a provisional 12-week plan. It is designed to improve speaking fluency and reduce recurring errors on familiar, useful topics. It does not promise a CEFR level change.
 
 ## Weekly Time
-- Monday: 15 minutes speaking.
+- Tuesday: 15 minutes speaking.
 - Wednesday: 15 minutes speaking.
-- Friday: 15 minutes speaking.
+- Thursday: 15 minutes speaking.
 - Saturday: 30 minutes speaking and review.
 - Optional independent input: 15–20 minutes of listening or reading when practical.
 
@@ -83,9 +83,9 @@ Record a provisional CEFR estimate only; this is not a formal assessment. Adjust
 - Do not infer a CEFR level change from one speaking sample alone.
 
 ## Standard Weekly Rhythm
-- Monday: conversation and one main correction focus.
+- Tuesday: conversation and one main correction focus.
 - Wednesday: continue the week's topic and recycle vocabulary.
-- Friday: role-play or spontaneous speaking task.
+- Thursday: role-play or spontaneous speaking task.
 - Saturday: longer conversation, spaced repetition, error review and weekly takeaways.
 
 ## Adaptation Rules
