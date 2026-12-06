@@ -1,79 +1,102 @@
 # ATHENA — Vocabulary and Spaced Repetition
 
-## How to Use This File
-- Add useful words and expressions from completed lessons.
-- At the start of every lesson, review entries whose next review date is today or earlier.
-- Ask the learner to recall or use the item before showing its Russian translation.
-- Review intervals for new items: 1, 3, 7, 14 and 30 days after learning.
-- If recalled correctly, move the next review date to the next interval. If not recalled, practise it and set the next review for the following day.
-- A review date is a prompt, not proof of mastery.
+## Operating Rules
+- Maximum 5 new vocabulary items per calendar week.
+- Review only items due today or overdue.
+- Review no more than 5–7 items in one session. Carry the remainder forward in date order.
+- Ask for recall or use before showing the Russian meaning.
+- "Stage" means the next successful review stage to complete.
+- Intervals from learning / previous successful review: Stage 1 = 1 day; Stage 2 = 3 days; Stage 3 = 7 days; Stage 4 = 14 days; Stage 5 = 30 days.
+- After successful Stage 5, mark "Completed". If recalled incorrectly, practise and reset to Stage 1 with the next review tomorrow.
+- Update dates and stages only after the learner's actual response. Do not mark untested items as reviewed.
 
-## New Items — Lesson 04 (2026-12-06)
+## Active New Vocabulary — Lesson 04
+Only five items are active in the current learning cycle. Other Lesson 04 expressions are retained in the backlog and are not scheduled as new items.
 
-| English | Russian meaning | Example | Learned | Next review |
-|---|---|---|---|---|
-| a difficult week | трудная неделя | It was a difficult week. | 2026-12-06 | 2026-12-07 |
-| affect someone | влиять на кого-либо; затрагивать | It really affected me. | 2026-12-06 | 2026-12-07 |
-| hit me hard | сильно меня задело / тяжело на мне отразилось | The market crash really hit me hard. | 2026-12-06 | 2026-12-07 |
-| drop sharply | резко упасть | Bitcoin dropped sharply in a few days. | 2026-12-06 | 2026-12-07 |
-| market crash | обвал рынка | I felt nervous during the crypto market crash. | 2026-12-06 | 2026-12-07 |
-| feel nervous | нервничать; чувствовать тревогу | It made me feel very nervous. | 2026-12-06 | 2026-12-07 |
-| reduce stress | снизить стресс | I check crypto less often to reduce stress. | 2026-12-06 | 2026-12-07 |
-| once a week | один раз в неделю | I check crypto once a week, on Sundays. | 2026-12-06 | 2026-12-07 |
-| spend time doing something | тратить время на какое-либо занятие | I spend about 30 minutes checking crypto. | 2026-12-06 | 2026-12-07 |
+| English | Russian meaning | Example | Learned | Stage | Next review |
+|---|---|---|---|---:|---|
+| a difficult week | трудная неделя | It was a difficult week. | 2026-12-06 | 1/5 | 2026-12-07 |
+| affect someone | влиять на кого-либо; затрагивать | It really affected me. | 2026-12-06 | 1/5 | 2026-12-07 |
+| drop sharply | резко упасть | Bitcoin dropped sharply in a few days. | 2026-12-06 | 1/5 | 2026-12-07 |
+| once a week | один раз в неделю | I check crypto once a week, on Sundays. | 2026-12-06 | 1/5 | 2026-12-07 |
+| spend time doing something | тратить время на какое-либо занятие | I spend about 30 minutes checking crypto. | 2026-12-06 | 1/5 | 2026-12-07 |
 
-## 2026-11-22 — Lesson 01
+## Backlog — Lesson 04
+These are useful but deferred; do not count them as newly introduced until they are activated within the weekly limit.
 
-| English | Russian meaning | Example / note |
+| English | Russian meaning | Example |
 |---|---|---|
-| take your time | не торопись; не спеши | Take your time. I'll wait. |
-| interrupt | перебивать | Please don't interrupt me while I'm speaking. |
-| idiomatic expressions | устойчивые выражения; идиомы | Try to use idiomatic expressions naturally. |
-| takeaways | основные выводы; ключевые мысли | What are your main takeaways from the meeting? |
-| conclusions | выводы | We discussed the results and reached a conclusion. |
-| lessons learned | извлечённые уроки | Let's document the lessons learned. |
-| by the way | кстати | By the way, how was your weekend? |
-| to be honest | честно говоря | To be honest, I don't have any special plans. |
-| keep in mind | имей в виду | Keep in mind that the deadline is Friday. |
-| go on | продолжай | Go on, I'm listening. |
-| I'm off | я сегодня не работаю / у меня выходной | It's Sunday, so I'm off. |
-| last | длиться | The play lasted more than three hours. |
-| walk around | прогуливаться; ходить по району | We walked around the neighbourhood. |
-| neighbourhood | район; окрестности | We walked around the neighbourhood. |
-| meet friends | встретиться с друзьями | We met our friends at a bar. |
-| a pint of beer | пинта пива | I had a pint of beer. |
-| a shot | рюмка крепкого алкоголя; шот | I had one shot. |
-| after that | после этого | After that, we went to a bar. |
+| hit me hard | сильно меня задело / тяжело на мне отразилось | The market crash really hit me hard. |
+| market crash | обвал рынка | I felt nervous during the crypto market crash. |
+| feel nervous | нервничать; чувствовать тревогу | It made me feel very nervous. |
+| reduce stress | снизить стресс | I check crypto less often to reduce stress. |
 
-## 2026-11-24 — Lesson 02
+## Legacy Review Queue — Lessons 01 and 02
+Legacy items are reintroduced in small batches. Each batch has one initial review date; the queue is capped at 5–7 items per session. Dates below are staggered so the whole backlog does not become due at once. Stage 1 is the first review in the new system.
 
-| English | Russian meaning | Example / note |
-|---|---|---|
-| fall behind | отставать; не успевать | Our sales fell behind because customers had no money. |
-| make sense | иметь смысл; звучать логично | Your explanation makes sense. |
-| drilling | многократное повторение для закрепления | We've been drilling dates for a while. |
-| chest | грудь (мужская / нейтральная) | She likes to push my chest with her legs. |
-| uprising | восстание | The robots start an uprising against humans. |
-| rebellion | бунт; восстание | A rebellion broke out in the city. |
-| to be into something | увлекаться чем-то | I'm into adventure games. |
-| in a hurry | торопиться | I'm not in a hurry. |
-| deliver on time | сдать в срок | They didn't deliver the analytics on time. |
-| in summer | летом | I'll buy it in summer. |
-| pre-order | предварительный заказ | Pre-orders are already open. |
-| co-op game | кооперативная игра | Co-op games are my favorites. |
-| Collector's Edition | коллекционное издание | The Collector's Edition includes a helmet replica. |
-| launch | запуск (игры, продукта) | The game launches on February fourth. |
-| see you tomorrow | до завтра | See you tomorrow. |
-| talk to you later | поговорим позже | Talk to you later. |
-| have a good one | хорошего дня | Have a good one. |
-| catch you later | увидимся | Catch you later. |
+### Batch A — 2026-12-08
+| English | Russian meaning | Example / note | Stage | Next review |
+|---|---|---|---:|---|
+| take your time | не торопись; не спеши | Take your time. I'll wait. | 1/5 | 2026-12-08 |
+| interrupt | перебивать | Please don't interrupt me while I'm speaking. | 1/5 | 2026-12-08 |
+| takeaways | основные выводы; ключевые мысли | What are your main takeaways from the meeting? | 1/5 | 2026-12-08 |
+| lessons learned | извлечённые уроки | Let's document the lessons learned. | 1/5 | 2026-12-08 |
+| keep in mind | имей в виду | Keep in mind that the deadline is Friday. | 1/5 | 2026-12-08 |
 
-## Usage Notes
+### Batch B — 2026-12-10
+| English | Russian meaning | Example / note | Stage | Next review |
+|---|---|---|---:|---|
+| by the way | кстати | By the way, how was your weekend? | 1/5 | 2026-12-10 |
+| to be honest | честно говоря | To be honest, I don't have any special plans. | 1/5 | 2026-12-10 |
+| go on | продолжай | Go on, I'm listening. | 1/5 | 2026-12-10 |
+| last | длиться | The play lasted more than three hours. | 1/5 | 2026-12-10 |
+| walk around | прогуливаться; ходить по району | We walked around the neighbourhood. | 1/5 | 2026-12-10 |
+
+### Batch C — 2026-12-12
+| English | Russian meaning | Example / note | Stage | Next review |
+|---|---|---|---:|---|
+| conclusions | выводы | We discussed the results and reached a conclusion. | 1/5 | 2026-12-12 |
+| neighbourhood | район; окрестности | We walked around the neighbourhood. | 1/5 | 2026-12-12 |
+| meet friends | встретиться с друзьями | We met our friends at a bar. | 1/5 | 2026-12-12 |
+| fall behind | отставать; не успевать | Our sales fell behind because customers had no money. | 1/5 | 2026-12-12 |
+| make sense | иметь смысл; звучать логично | Your explanation makes sense. | 1/5 | 2026-12-12 |
+
+### Batch D — 2026-12-15
+| English | Russian meaning | Example / note | Stage | Next review |
+|---|---|---|---:|---|
+| drilling | многократное повторение для закрепления | We've been drilling dates for a while. | 1/5 | 2026-12-15 |
+| uprising | восстание | The robots start an uprising against humans. | 1/5 | 2026-12-15 |
+| rebellion | бунт; восстание | A rebellion broke out in the city. | 1/5 | 2026-12-15 |
+| to be into something | увлекаться чем-то | I'm into adventure games. | 1/5 | 2026-12-15 |
+| in a hurry | торопиться | I'm not in a hurry. | 1/5 | 2026-12-15 |
+
+### Batch E — 2026-12-17
+| English | Russian meaning | Example / note | Stage | Next review |
+|---|---|---|---:|---|
+| deliver on time | сдать в срок | They didn't deliver the analytics on time. | 1/5 | 2026-12-17 |
+| in summer | летом | I'll buy it in summer. | 1/5 | 2026-12-17 |
+| pre-order | предварительный заказ | Pre-orders are already open. | 1/5 | 2026-12-17 |
+| co-op game | кооперативная игра | Co-op games are my favorites. | 1/5 | 2026-12-17 |
+| launch | запуск (игры, продукта) | The game launches in February. | 1/5 | 2026-12-17 |
+
+## Deferred / Low-Priority Items
+Do not schedule these for spaced repetition unless they become useful in a real conversation:
+- a pint of beer
+- a shot
+- chest
+- idiomatic expressions (as a generic phrase)
+- see you tomorrow
+- talk to you later
+- have a good one
+- catch you later
+- Collector's Edition
+
+## Corrected Usage Notes
 - "Affect" is a verb: "It really affected me." "Effect" is usually a noun: "It had a strong effect on me."
-- "Hit me hard" is an informal expression meaning something had a strong emotional impact.
-- Use "drop" for a falling market price: "Bitcoin dropped a lot."
+- "Hit me hard" is informal and means something had a strong emotional impact.
 - "In a few days" needs the article "a".
 - Use "made" in the past: "It made me feel nervous."
-- Use present simple for a current routine: "I spend 30 minutes checking crypto." Use past simple for a completed past action: "I spent 30 minutes checking crypto yesterday."
+- Use present simple for a current routine: "I spend 30 minutes checking crypto." Use past simple for a completed action: "I spent 30 minutes checking crypto yesterday."
 - "Once a week" means one time per week.
+- "I'm off" by itself normally means "I'm leaving" / "я ухожу". For a day off, use "I'm off today" or "I have the day off."
 - "To be into something" is informal but common in spoken English.
