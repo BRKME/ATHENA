@@ -4,7 +4,7 @@
 - Programme setup date: 2026-12-06.
 - Current level: provisional conversational estimate B1–B2; formal baseline diagnostic still required.
 - 12-week goal: improve fluency on familiar topics, reduce recurring errors and communicate more confidently in practical situations.
-- Planned speaking: 75 minutes per week (Mon/Wed/Fri 15 minutes; Sat 30 minutes).
+- Planned speaking: 75 minutes per week (Tue/Wed/Thu 15 minutes; Sat 30 minutes).
 - Independent listening/reading: optional; record a brief weekly summary when available.
 
 ## Baseline Diagnostic
