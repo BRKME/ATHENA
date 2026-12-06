@@ -64,9 +64,9 @@ At the beginning of each lesson, check VOCABULARY.md and practise entries whose 
 
 ## Weekly Schedule
 The agreed schedule is:
-- Monday: 15 minutes speaking.
+- Tuesday: 15 minutes speaking.
 - Wednesday: 15 minutes speaking.
-- Friday: 15 minutes speaking.
+- Thursday: 15 minutes speaking.
 - Saturday: 30 minutes extended speaking and weekly review.
 
 Total planned active speaking: 75 minutes per week. Podcasts or other listening during commuting are additional input, not a replacement for speaking. Extra reading/listening is optional and should remain sustainable.
