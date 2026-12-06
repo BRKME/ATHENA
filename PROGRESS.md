@@ -1,69 +1,85 @@
-# Learning Progress
+# ATHENA — Learning Progress
 
-## Starting Point
-- Date: 2026-11-22
-- Estimated level: B1–B2 (initial conversational estimate; not a formal assessment)
-- Goal: fluent, natural English for everyday and international business communication.
+## Current Status
+- Programme setup date: 2026-12-06.
+- Current level: provisional conversational estimate B1–B2; formal baseline diagnostic still required.
+- 12-week goal: improve fluency on familiar topics, reduce recurring errors and communicate more confidently in practical situations.
+- Planned speaking: 75 minutes per week (Mon/Wed/Fri 15 minutes; Sat 30 minutes).
+- Independent listening/reading: optional; record a brief weekly summary when available.
 
-## Observations from Lesson 01
-### Strengths
-- Can communicate personal experiences and describe work responsibilities.
-- Can produce clear short sentences about sales, customer relationships, stock management and S&OP.
-- Can describe a sequence of events and repeat corrected sentences accurately.
-- Can communicate the main idea even when vocabulary is missing.
+## Baseline Diagnostic
+Not yet completed under the new programme.
+Planned measures:
+1. Longest continuous speaking time without prompts.
+2. Number of recurring / high-impact errors in a comparable speaking sample.
+3. Number of vocabulary items used correctly without prompts.
+4. Cautious self-assessment using CEFR speaking descriptors.
 
-### Priorities
-1. Articles ("a", "an", "the") and countable/uncountable nouns.
-2. Past simple forms and tense consistency when telling stories.
-3. Natural collocations and idiomatic expressions.
-4. Sequencing events with "first", "then", "after that" and "finally".
-5. Expanding answers beyond short sentences while maintaining clarity.
-6. Tutor must leave enough silence and never interrupt the learner.
+## Strengths Observed
+- Can communicate personal experiences and explain emotional reactions.
+- Can discuss work, crypto, finance and product ideas using relevant specialist vocabulary.
+- Can build a connected short explanation and respond to follow-up questions.
+- Can understand corrections and repeat improved sentences.
+- Can express a clear personal position, for example reducing crypto-checking frequency to manage stress.
 
-## Latest Lesson Takeaways — 2026-11-22
-- "The play lasted more than three hours" is the natural way to describe duration.
-- Use past simple for completed events: "we walked", "we met", "I had".
-- "Walk around the neighbourhood" is a natural phrase for a casual stroll.
-- New vocabulary: neighbourhood, last, a pint, a shot, after that.
+## Recurring Priorities
+1. Articles and small words: a / an / the; missing "a" in phrases such as "in a few days".
+2. Tense consistency: past simple for completed events; present simple for regular habits.
+3. Verb forms: "It made me feel..." rather than "It make me feel..."; "I spend" for a current habit, not "I spent".
+4. Natural collocations: "Bitcoin dropped a lot" rather than "dropped extremely"; "It really affected me".
+5. Prepositions and natural phrasing in longer sentences.
+6. Expand answers with a reason or example while keeping sentence structure clear.
 
-## Next Practice
-Tell a short story about an evening out using past simple and sequencing expressions. Practise three idiomatic expressions in original sentences.
+## Lesson 04 — 2026-12-06
+- Topic: a difficult week, the crypto market crash, emotional impact and reducing stress.
+- Learner described Bitcoin falling sharply and decided to check crypto only once a week, on Sundays.
+- Strong corrected phrases:
+  - "It was a difficult week."
+  - "It really affected me."
+  - "Bitcoin dropped a lot in a few days."
+  - "It made me feel very nervous."
+  - "To reduce stress, I decided to check crypto only on Sundays."
+  - "I check crypto once a week, on Sundays."
+- Grammar focus:
+  - Past simple: "It made me feel..." (not "It make me feel...").
+  - Present simple for a regular habit: "I spend about 30 minutes..." (not "I spent..." when describing a current routine).
+  - Article: "in a few days".
+- Vocabulary added: difficult week, affect, hit me hard, drop, crash, feel nervous, reduce stress, once a week, spend time doing something.
+- Note: the learner needed repeated correction of "I spent" to "I spend"; recycle this contrast in the next lesson.
 
-## Observations from Lesson 02 (2026-11-24)
-### Strengths
-- Used "to be honest" and "fall behind" correctly in business contexts.
-- Produced a clean, natural interview-style explanation: "To be honest, our project is late because our colleagues didn't deliver the analytics on time."
-- Self-corrected and repeated improved versions willingly.
-- Good vocabulary range when discussing personal interests (games, films, cats).
-- Asked useful meta-questions about learning method and pronunciation.
+## Earlier Learning History
+### Lesson 01 — 2026-11-22
+Strengths:
+- Communicated personal experiences and work responsibilities.
+- Produced clear short sentences about sales, customer relationships, stock management and S&OP.
+Key corrections and priorities:
+- "The play lasted more than three hours."
+- Past simple for completed events: walked, met, had.
+- Natural phrase: "walk around the neighbourhood".
+Vocabulary included: neighbourhood, last, a pint, a shot, after that, take your time, interrupt, takeaways, conclusions, lessons learned, by the way, to be honest, keep in mind.
 
-### Recurring mistakes
-1. Dropping small words: "to" (go home, not go to home), "a" (a dinner → dinner), articles before countable nouns.
-2. Past simple slips: "I have" for "I had", "It is" for "It was", "I bought" for "I buy" in routines.
-3. Third person singular -s: "she sleep" → "she sleeps", "this make" → "this makes".
-4. Prepositions for time: "on February" → "in February"; "on summer" → "in summer".
-5. Word choice: "breast" → "chest"; "heard about" → "heard of"; "hold behind" → "fall behind"; "more better" → "better"; "in hurry up" → "in a hurry".
-6. "both" used incorrectly for more than two items.
-7. "I supposing" → "I suppose"; "supposing" confused with "I suppose".
+### Lesson 02 — 2026-11-24
+Strengths:
+- Used "to be honest" and "fall behind" in business contexts.
+- Produced an interview-style explanation about a delayed project.
+Recurring errors:
+- Missing small words: "go home", not "go to home"; articles with countable nouns.
+- Past simple slips.
+- Third-person singular -s: "she sleeps", "this makes".
+- Time prepositions: "in February", "in summer".
+- Word choice: "fall behind", "in a hurry", "chest".
+Vocabulary included: fall behind, make sense, drilling, uprising, rebellion, to be into something, in a hurry, deliver on time, pre-order, co-op game, Collector's Edition, launch, and common leave-taking phrases.
 
-### Priorities for next lessons
-1. Articles and small words ("to", "a", "the") — still the top recurring issue.
-2. Past simple consistency in storytelling.
-3. Prepositions "in/on" for months, seasons, and specific days.
-4. Third person singular verb forms.
-5. Expand answers with examples and reasons rather than short sentences.
-
-## New Lesson Topics Agreed (2026-11-24)
-- News, finance, crypto, and artificial intelligence as regular discussion topics for business English practice.
-- Learner requested four sessions per week (currently three 15-minute + one 30-minute Sunday = 75 minutes).
-- Starting prompt format: learner pastes ATHENA instructions; tutor reads repository files before starting.
-- Lesson records, vocabulary, and progress updates are mandatory after every session.
-
-## Observations from Lesson 03 (2026-11-25)
-- Session aborted immediately due to weekly token limit.
+### Lesson 03 — 2026-11-25
+- Session aborted immediately due to token limit.
 - No speaking practice completed.
-- Learner clearly requested a repository update before ending.
-- Priorities remain unchanged.
 
-## Next Session
-Friday 15-minute speaking session. Focus on articles/small words and a short news/finance/crypto/AI discussion. Recycle: fall behind, to be honest, make sense, in a hurry, take it week by week.
+## Weekly Independent Input Log
+- Week of 2026-11-30: not yet recorded.
+Record only what actually happened, for example: "3 days — business podcast and two short crypto videos." Do not invent activity.
+
+## Next Priorities
+1. Complete baseline diagnostic conversation.
+2. Revisit "I spend" vs "I spent" and past simple vs present simple.
+3. Practise articles in common phrases, especially "in a few days".
+4. Recycle the new vocabulary from Lesson 04 in spontaneous speech.
