@@ -5,7 +5,7 @@
 - Current level: provisional conversational estimate B1–B2; baseline diagnostic not yet completed.
 - Goal: improve speaking fluency on useful topics and reduce recurring errors; no guaranteed CEFR-level change.
 - Planned speaking: 75 minutes per week (Tue/Wed/Thu 15 minutes; Sat 30 minutes).
-- Completed speaking lessons before programme start: Lessons 01, 02 and 04. Lesson 03 was aborted and contains no practice.
+- Completed speaking lessons: Lessons 01, 02, 04, 05. Lesson 03 was aborted and contains no practice.
 
 ## Baseline Diagnostic
 - Status: pending.
@@ -25,10 +25,11 @@
 - Can build a connected explanation and respond to follow-up questions.
 - Can understand corrections and repeat improved sentences.
 - Can express a clear position and explain a practical decision.
+- Can produce natural mini-dialogues with reviewed expressions and flip sentence frames creatively.
 
 ## Active Priorities
-1. **Articles and small words** — especially missing articles in common phrases such as "in a few days".
-2. **Tense consistency** — past simple for completed events; present simple for current habits.
+1. **Articles and small words** — especially missing articles in common phrases such as "in a few days" and "all the lessons".
+2. **Tense consistency** — past simple for completed events; present simple for current habits; present perfect for ongoing states.
 3. **Natural collocations** — choose idiomatic combinations such as "drop sharply" / "drop a lot" and "it really affected me".
 
 ## Reserve Priorities
@@ -50,7 +51,7 @@ Record only actual activity, for example: "3 days — business podcast and two s
 
 ## Next Actions
 1. Complete the baseline diagnostic using the fixed prompt.
-2. Review the first small batch of legacy vocabulary; never exceed 5–7 items in one session.
+2. Review Batch A items on 2026-12-11 (Stage 2); Batch B becomes due 2026-12-10.
 3. Recycle the three active priorities in spontaneous speech.
 
 ## Repository Structure

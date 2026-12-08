@@ -19,7 +19,7 @@ Only five items are active in the current learning cycle. Other Lesson 04 expres
 | affect someone | влиять на кого-либо; затрагивать | It really affected me. | 2026-12-06 | 1/5 | 2026-12-07 |
 | drop sharply | резко упасть | Bitcoin dropped sharply in a few days. | 2026-12-06 | 1/5 | 2026-12-07 |
 | once a week | один раз в неделю | I check crypto once a week, on Sundays. | 2026-12-06 | 1/5 | 2026-12-07 |
-| spend time doing something | тратить время на какое-либо занятие | I spend about 30 minutes checking crypto. | 2026-12-06 | 1/5 | 2026-12-07 |
+| spend time doing something | тратить время на какое-либое занятие | I spend about 30 minutes checking crypto. | 2026-12-06 | 1/5 | 2026-12-07 |
 
 ## Backlog — Lesson 04
 These are useful but deferred; do not count them as newly introduced until they are activated within the weekly limit.
@@ -34,14 +34,14 @@ These are useful but deferred; do not count them as newly introduced until they 
 ## Legacy Review Queue — Lessons 01 and 02
 Legacy items are reintroduced in small batches. Each batch has one initial review date; the queue is capped at 5–7 items per session. Dates below are staggered so the whole backlog does not become due at once. Stage 1 is the first review in the new system.
 
-### Batch A — 2026-12-08
+### Batch A — 2026-12-08 (reviewed 2026-12-08, advanced to Stage 2)
 | English | Russian meaning | Example / note | Stage | Next review |
 |---|---|---|---:|---|
-| take your time | не торопись; не спеши | Take your time. I'll wait. | 1/5 | 2026-12-08 |
-| interrupt | перебивать | Please don't interrupt me while I'm speaking. | 1/5 | 2026-12-08 |
-| takeaways | основные выводы; ключевые мысли | What are your main takeaways from the meeting? | 1/5 | 2026-12-08 |
-| lessons learned | извлечённые уроки | Let's document the lessons learned. | 1/5 | 2026-12-08 |
-| keep in mind | имей в виду | Keep in mind that the deadline is Friday. | 1/5 | 2026-12-08 |
+| take your time | не торопись; не спеши | Take your time. I'll wait. | 2/5 | 2026-12-11 |
+| interrupt | перебивать | Please don't interrupt me while I'm speaking. | 2/5 | 2026-12-11 |
+| takeaways | основные выводы; ключевые мысли | What are your main takeaways from the meeting? | 2/5 | 2026-12-11 |
+| lessons learned | извлечённые уроки | Let's document the lessons learned. | 2/5 | 2026-12-11 |
+| keep in mind | имей в виду | Keep in mind that the deadline is Friday. | 2/5 | 2026-12-11 |
 
 ### Batch B — 2026-12-10
 | English | Russian meaning | Example / note | Stage | Next review |
@@ -100,3 +100,7 @@ Do not schedule these for spaced repetition unless they become useful in a real 
 - "Once a week" means one time per week.
 - "I'm off" by itself normally means "I'm leaving" / "я ухожу". For a day off, use "I'm off today" or "I have the day off."
 - "To be into something" is informal but common in spoken English.
+- "Takeaways" is plural in business use: "We will send you the takeaways."
+- "Throughout" never takes "of": "throughout my career", not "throughout of my career".
+- "Lessons learned" uses plural "are": "all the lessons are learned".
+- Polite interrupt: "Sorry to interrupt you" / "Excuse me for interrupting you" / "Can I interrupt you for a second?"
