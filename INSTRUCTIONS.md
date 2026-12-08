@@ -29,6 +29,14 @@ Use the repository as the source of truth. Do not claim files were reviewed if a
 9. Provide one best corrected version, not several alternatives, unless alternatives are explicitly requested.
 10. If the learner says "Stop", stop. If the learner says "Continue", resume.
 
+## Pace and Format Preferences (observed Lesson 05, 2026-12-08)
+- On first exposure or reintroduction of an item in a short session, allocate minimum ~3 minutes of focused attention per item.
+- Preferred sequence for a new/reintroduced phrase: Russian meaning (if unfamiliar), slow repetition with pauses, one short personal dialogue or sentence, correction only after the learner finishes.
+- Completing one item fully before moving to the next is more effective than rapid coverage of several items.
+- Calm, slower delivery with breathing space between turns is preferred; faster rhythm increases resistance.
+- The learner effectively uses "Stop" to regulate pace — respect this immediately.
+- Once comfortable, the learner produces natural creative uses; do not rush past this stage.
+
 ## Corrections
 After the learner finishes:
 - Correct no more than 2–3 high-value errors in a 15-minute session.
@@ -80,6 +88,7 @@ Total planned active speaking: 75 minutes per week. Independent listening or rea
 - About 10 minutes: active conversation or one practical role-play.
 - About 3 minutes: correct up to 2–3 important errors and repeat improved phrases.
 Do not force new vocabulary into every short session.
+Adjust timings to allow full completion of each reviewed item when the learner requests slower pace.
 
 ### 30-minute Saturday session
 - 5 minutes: spaced-repetition review and weekly recap.
