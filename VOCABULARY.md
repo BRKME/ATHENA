@@ -19,7 +19,7 @@ Only five items are active in the current learning cycle. Other Lesson 04 expres
 | affect someone | влиять на кого-либо; затрагивать | It really affected me. | 2026-12-06 | 1/5 | 2026-12-07 |
 | drop sharply | резко упасть | Bitcoin dropped sharply in a few days. | 2026-12-06 | 1/5 | 2026-12-07 |
 | once a week | один раз в неделю | I check crypto once a week, on Sundays. | 2026-12-06 | 1/5 | 2026-12-07 |
-| spend time doing something | тратить время на какое-либое занятие | I spend about 30 minutes checking crypto. | 2026-12-06 | 1/5 | 2026-12-07 |
+| spend time doing something | тратить время на какое-либо занятие | I spend about 30 minutes checking crypto. | 2026-12-06 | 1/5 | 2026-12-07 |
 
 ## Backlog — Lesson 04
 These are useful but deferred; do not count them as newly introduced until they are activated within the weekly limit.
@@ -43,14 +43,14 @@ Legacy items are reintroduced in small batches. Each batch has one initial revie
 | lessons learned | извлечённые уроки | Let's document the lessons learned. | 2/5 | 2026-12-11 |
 | keep in mind | имей в виду | Keep in mind that the deadline is Friday. | 2/5 | 2026-12-11 |
 
-### Batch B — 2026-12-10
+### Batch B — 2026-12-09 (reviewed 2026-12-09, advanced to Stage 2)
 | English | Russian meaning | Example / note | Stage | Next review |
 |---|---|---|---:|---|
-| by the way | кстати | By the way, how was your weekend? | 1/5 | 2026-12-10 |
-| to be honest | честно говоря | To be honest, I don't have any special plans. | 1/5 | 2026-12-10 |
-| go on | продолжай | Go on, I'm listening. | 1/5 | 2026-12-10 |
-| last | длиться | The play lasted more than three hours. | 1/5 | 2026-12-10 |
-| walk around | прогуливаться; ходить по району | We walked around the neighbourhood. | 1/5 | 2026-12-10 |
+| by the way | кстати | By the way, how was your weekend? | 2/5 | 2026-12-12 |
+| to be honest | честно говоря | To be honest, I don't have any special plans. | 2/5 | 2026-12-12 |
+| go on | продолжай | Go on, I'm listening. | 2/5 | 2026-12-12 |
+| last | длиться | The play lasted more than three hours. | 2/5 | 2026-12-12 |
+| walk around | прогуливаться; ходить по району | We walked around the neighbourhood. | 2/5 | 2026-12-12 |
 
 ### Batch C — 2026-12-12
 | English | Russian meaning | Example / note | Stage | Next review |
@@ -104,3 +104,5 @@ Do not schedule these for spaced repetition unless they become useful in a real 
 - "Throughout" never takes "of": "throughout my career", not "throughout of my career".
 - "Lessons learned" uses plural "are": "all the lessons are learned".
 - Polite interrupt: "Sorry to interrupt you" / "Excuse me for interrupting you" / "Can I interrupt you for a second?"
+- "Be so kind as to" (not "be so polite to") for polite requests.
+- "By the way" can soften an almost-embarrassed question: "By the way, could you be so kind as to help me?"
