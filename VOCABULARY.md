@@ -34,7 +34,7 @@ These are useful but deferred; do not count them as newly introduced until they 
 ## Legacy Review Queue — Lessons 01 and 02
 Legacy items are reintroduced in small batches. Each batch has one initial review date; the queue is capped at 5–7 items per session. Dates below are staggered so the whole backlog does not become due at once. Stage 1 is the first review in the new system.
 
-### Batch A — 2026-12-08 (reviewed 2026-12-08, advanced to Stage 2)
+### Batch A — 2026-12-08 (reviewed 2026-12-08, advanced to Stage 2; reviewed again 2026-12-26)
 | English | Russian meaning | Example / note | Stage | Next review |
 |---|---|---|---:|---|
 | take your time | не торопись; не спеши | Take your time. I'll wait. | 2/5 | 2026-12-11 |
@@ -43,7 +43,7 @@ Legacy items are reintroduced in small batches. Each batch has one initial revie
 | lessons learned | извлечённые уроки | Let's document the lessons learned. | 2/5 | 2026-12-11 |
 | keep in mind | имей в виду | Keep in mind that the deadline is Friday. | 2/5 | 2026-12-11 |
 
-### Batch B — 2026-12-09 (reviewed 2026-12-09, advanced to Stage 2)
+### Batch B — 2026-12-09 (reviewed 2026-12-09, advanced to Stage 2; reviewed again 2026-12-26)
 | English | Russian meaning | Example / note | Stage | Next review |
 |---|---|---|---:|---|
 | by the way | кстати | By the way, how was your weekend? | 2/5 | 2026-12-12 |
@@ -79,6 +79,22 @@ Legacy items are reintroduced in small batches. Each batch has one initial revie
 | co-op game | кооперативная игра | Co-op games are my favorites. | 1/5 | 2026-12-17 |
 | launch | запуск (игры, продукта) | The game launches in February. | 1/5 | 2026-12-17 |
 
+## New Vocabulary — Lesson 06 (health & travel, 2026-12-26)
+Introduced through scenario practice (travel narrative + doctor visit). Not yet in spaced repetition; candidate for activation in a future batch.
+
+| English | Russian meaning | Example | Drilled |
+|---|---|---|---|
+| in advance | заранее | I booked a table in advance. | Yes — 5+ sentence frames |
+| sore throat | болит горло | I have a sore throat. | Yes |
+| runny nose | насморк | I have a runny nose. | Yes |
+| prescribed | назначил (лекарство) | The doctor prescribed antibiotics. | Yes |
+| I'm taking medicine | я принимаю лекарства | I'm taking medicine. | Yes |
+| stay in bed | лежать в постели | I have to stay in bed. | Yes |
+| I've recovered | я выздоровел | I'm better. | Yes |
+| go back | вернуться | I'd like to go back in summer. | Yes |
+| on time | вовремя | I arrived on time. | Yes |
+| pay for | оплачивать (что-то) | I paid for them by credit card. | Yes |
+
 ## Deferred / Low-Priority Items
 Do not schedule these for spaced repetition unless they become useful in a real conversation:
 - a pint of beer
@@ -106,3 +122,13 @@ Do not schedule these for spaced repetition unless they become useful in a real 
 - Polite interrupt: "Sorry to interrupt you" / "Excuse me for interrupting you" / "Can I interrupt you for a second?"
 - "Be so kind as to" (not "be so polite to") for polite requests.
 - "By the way" can soften an almost-embarrassed question: "By the way, could you be so kind as to help me?"
+- "On time" = вовремя (не "in time", не "at time").
+- "Pay for" always takes "for": "I paid for the tickets".
+- "In advance" = заранее; "in advance of" is formal; "before" is the natural spoken alternative.
+- "Run" (liquid) = течь: the tap is running, a runny nose.
+- "Feel" + adjective, no reflexive: "I felt happy", not "I felt myself happy".
+- "Go back" (not just "visit") for returning to a place you already like.
+- Recovery: "I'm better" / "I've recovered" — not "I'm fine".
+- "Sore throat" (not "throat ache"); "runny nose" (not "sneeze", not "running nose").
+- "Stay in bed" (not "lie down on the bed") for being ordered to rest.
+- "I'm taking medicine" (process) vs "I have some medicines" (possession).
