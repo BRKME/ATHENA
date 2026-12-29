@@ -34,66 +34,61 @@ These are useful but deferred; do not count them as newly introduced until they 
 ## Legacy Review Queue — Lessons 01 and 02
 Legacy items are reintroduced in small batches. Each batch has one initial review date; the queue is capped at 5–7 items per session. Dates below are staggered so the whole backlog does not become due at once. Stage 1 is the first review in the new system.
 
-### Batch A — 2026-12-08 (reviewed 2026-12-08, advanced to Stage 2; reviewed again 2026-12-26)
+### Batch A — reviewed 2026-12-29 (was due 2026-12-11, overdue; advanced to Stage 3)
 | English | Russian meaning | Example / note | Stage | Next review |
 |---|---|---|---:|---|
-| take your time | не торопись; не спеши | Take your time. I'll wait. | 2/5 | 2026-12-11 |
-| interrupt | перебивать | Please don't interrupt me while I'm speaking. | 2/5 | 2026-12-11 |
-| takeaways | основные выводы; ключевые мысли | What are your main takeaways from the meeting? | 2/5 | 2026-12-11 |
-| lessons learned | извлечённые уроки | Let's document the lessons learned. | 2/5 | 2026-12-11 |
-| keep in mind | имей в виду | Keep in mind that the deadline is Friday. | 2/5 | 2026-12-11 |
+| take your time | не торопись; не спеши | Take your time. I'll wait. | 3/5 | 2027-01-05 |
+| interrupt | перебивать | Please don't interrupt me while I'm speaking. | 3/5 | 2027-01-05 |
+| takeaways | основные выводы; ключевые мысли | What are your main takeaways from the meeting? | 3/5 | 2027-01-05 |
+| lessons learned | извлечённые уроки | Let's document the lessons learned. | 3/5 | 2027-01-05 |
+| keep in mind | имей в виду | Keep in mind that the deadline is Friday. | 3/5 | 2027-01-05 |
 
-### Batch B — 2026-12-09 (reviewed 2026-12-09, advanced to Stage 2; reviewed again 2026-12-26)
+### Batch B — reviewed 2026-12-29 (was due 2026-12-12, overdue; advanced to Stage 3)
 | English | Russian meaning | Example / note | Stage | Next review |
 |---|---|---|---:|---|
-| by the way | кстати | By the way, how was your weekend? | 2/5 | 2026-12-12 |
-| to be honest | честно говоря | To be honest, I don't have any special plans. | 2/5 | 2026-12-12 |
-| go on | продолжай | Go on, I'm listening. | 2/5 | 2026-12-12 |
-| last | длиться | The play lasted more than three hours. | 2/5 | 2026-12-12 |
-| walk around | прогуливаться; ходить по району | We walked around the neighbourhood. | 2/5 | 2026-12-12 |
+| by the way | кстати | By the way, how was your weekend? | 3/5 | 2027-01-05 |
+| to be honest | честно говоря | To be honest, I don't have any special plans. | 3/5 | 2027-01-05 |
+| go on | продолжай | Go on, I'm listening. | 3/5 | 2027-01-05 |
+| last | длиться | The play lasted more than three hours. | 3/5 | 2027-01-05 |
+| walk around | прогуливаться; ходить по району | We walked around the neighbourhood. | 3/5 | 2027-01-05 |
 
-### Batch C — 2026-12-12
+### Batch C — reviewed 2026-12-29 (was due 2026-12-12, overdue; advanced to Stage 2)
 | English | Russian meaning | Example / note | Stage | Next review |
 |---|---|---|---:|---|
-| conclusions | выводы | We discussed the results and reached a conclusion. | 1/5 | 2026-12-12 |
-| neighbourhood | район; окрестности | We walked around the neighbourhood. | 1/5 | 2026-12-12 |
-| meet friends | встретиться с друзьями | We met our friends at a bar. | 1/5 | 2026-12-12 |
-| fall behind | отставать; не успевать | Our sales fell behind because customers had no money. | 1/5 | 2026-12-12 |
-| make sense | иметь смысл; звучать логично | Your explanation makes sense. | 1/5 | 2026-12-12 |
+| conclusions | выводы | We discussed the results and reached a conclusion. | 2/5 | 2027-01-01 |
+| neighbourhood | район; окрестности | We walked around the neighbourhood. | 2/5 | 2027-01-01 |
+| meet friends | встретиться с друзьями | We met our friends at a bar. | 2/5 | 2027-01-01 |
+| fall behind | отставать; не успевать | Our sales fell behind because customers had no money. | 2/5 | 2027-01-01 |
+| make sense | иметь смысл; звучать логично | Your explanation makes sense. | 2/5 | 2027-01-01 |
 
-### Batch D — 2026-12-15
+### Batch D — reviewed 2026-12-29 (was due 2026-12-15, overdue; advanced to Stage 2)
 | English | Russian meaning | Example / note | Stage | Next review |
 |---|---|---|---:|---|
-| drilling | многократное повторение для закрепления | We've been drilling dates for a while. | 1/5 | 2026-12-15 |
-| uprising | восстание | The robots start an uprising against humans. | 1/5 | 2026-12-15 |
-| rebellion | бунт; восстание | A rebellion broke out in the city. | 1/5 | 2026-12-15 |
-| to be into something | увлекаться чем-то | I'm into adventure games. | 1/5 | 2026-12-15 |
-| in a hurry | торопиться | I'm not in a hurry. | 1/5 | 2026-12-15 |
+| drilling | многократное повторение для закрепления | We've been drilling dates for a while. | 2/5 | 2027-01-01 |
+| uprising | восстание | The robots start an uprising against humans. | 2/5 | 2027-01-01 |
+| rebellion | бунт; восстание | A rebellion broke out in the city. | 2/5 | 2027-01-01 |
+| to be into something | увлекаться чем-то | I'm into adventure games. | 2/5 | 2027-01-01 |
+| in a hurry | торопиться | I'm not in a hurry. | 2/5 | 2027-01-01 |
 
-### Batch E — 2026-12-17
+### Batch E — reviewed 2026-12-29 (was due 2026-12-17, overdue; advanced to Stage 2)
 | English | Russian meaning | Example / note | Stage | Next review |
 |---|---|---|---:|---|
-| deliver on time | сдать в срок | They didn't deliver the analytics on time. | 1/5 | 2026-12-17 |
-| in summer | летом | I'll buy it in summer. | 1/5 | 2026-12-17 |
-| pre-order | предварительный заказ | Pre-orders are already open. | 1/5 | 2026-12-17 |
-| co-op game | кооперативная игра | Co-op games are my favorites. | 1/5 | 2026-12-17 |
-| launch | запуск (игры, продукта) | The game launches in February. | 1/5 | 2026-12-17 |
+| deliver on time | сдать в срок | They didn't deliver the analytics on time. | 2/5 | 2027-01-01 |
+| in summer | летом | I'll buy it in summer. | 2/5 | 2027-01-01 |
+| pre-order | предварительный заказ | Pre-orders are already open. | 2/5 | 2027-01-01 |
+| co-op game | кооперативная игра | Co-op games are my favorites. | 2/5 | 2027-01-01 |
+| launch | запуск (игры, продукта) | The game launches in February. | 2/5 | 2027-01-01 |
 
-## New Vocabulary — Lesson 06 (health & travel, 2026-12-26)
-Introduced through scenario practice (travel narrative + doctor visit). Not yet in spaced repetition; candidate for activation in a future batch.
+### Batch F — 2026-12-29 (activated from Lesson 06 health/travel vocabulary; 5 of 10 items, Stage 1)
+| English | Russian meaning | Example / note | Stage | Next review |
+|---|---|---|---:|---|
+| in advance | заранее | I booked a table in advance. | 1/5 | 2026-12-30 |
+| sore throat | болит горло | I have a sore throat. | 1/5 | 2026-12-30 |
+| runny nose | насморк | I have a runny nose. | 1/5 | 2026-12-30 |
+| prescribed | назначил (лекарство) | The doctor prescribed antibiotics. | 1/5 | 2026-12-30 |
+| stay in bed | лежать в постели | I have to stay in bed. | 1/5 | 2026-12-30 |
 
-| English | Russian meaning | Example | Drilled |
-|---|---|---|---|
-| in advance | заранее | I booked a table in advance. | Yes — 5+ sentence frames |
-| sore throat | болит горло | I have a sore throat. | Yes |
-| runny nose | насморк | I have a runny nose. | Yes |
-| prescribed | назначил (лекарство) | The doctor prescribed antibiotics. | Yes |
-| I'm taking medicine | я принимаю лекарства | I'm taking medicine. | Yes |
-| stay in bed | лежать в постели | I have to stay in bed. | Yes |
-| I've recovered | я выздоровел | I'm better. | Yes |
-| go back | вернуться | I'd like to go back in summer. | Yes |
-| on time | вовремя | I arrived on time. | Yes |
-| pay for | оплачивать (что-то) | I paid for them by credit card. | Yes |
+Remaining Lesson 06 items (not yet activated, deferred to next weekly cycle): I'm taking medicine, I've recovered, go back, on time, pay for.
 
 ## Deferred / Low-Priority Items
 Do not schedule these for spaced repetition unless they become useful in a real conversation:
@@ -132,3 +127,6 @@ Do not schedule these for spaced repetition unless they become useful in a real 
 - "Sore throat" (not "throat ache"); "runny nose" (not "sneeze", not "running nose").
 - "Stay in bed" (not "lie down on the bed") for being ordered to rest.
 - "I'm taking medicine" (process) vs "I have some medicines" (possession).
+- Fare question natural shortening: "How much do I owe you?" (drop "for the ride" when context is clear).
+- "I'll take both" for immediate decisions; "I take both" is not used for accepting an offer now.
+- Uncountable in service contexts: "good advice", "some medicine" (no article/plural).
