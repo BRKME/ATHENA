@@ -5,7 +5,7 @@
 - Current level: provisional conversational estimate B1–B2; baseline diagnostic not yet completed.
 - Goal: improve speaking fluency on useful topics and reduce recurring errors; no guaranteed CEFR-level change.
 - Planned speaking: 75 minutes per week (Tue/Wed/Thu 15 minutes; Sat 30 minutes).
-- Completed speaking lessons: Lessons 01, 02, 04, 05, 06. Lesson 03 was aborted and contains no practice.
+- Completed speaking lessons: Lessons 01, 02, 04, 05, 06, 07. Lesson 03 was aborted and contains no practice.
 
 ## Baseline Diagnostic
 - Status: pending.
@@ -29,18 +29,21 @@
 - Produced a coherent ~20-sentence travel narrative (Moscow business trip) with self-correction under guidance.
 - Asks precise meta-linguistic questions (article choice, tense selection) showing strong analytical engagement.
 - Requests targeted re-drill of weakest items — effective self-directed strategy.
-- Retains Batch A/B vocabulary after ~2.5 weeks with only minor recall slips.
+- Retains Batches A–E vocabulary after ~3 weeks with only minor recall slips.
+- Completed two full functional role-plays (pharmacy, taxi) using service-transaction language.
+- Self-corrected situational details (address name) without prompting.
 
 ## Active Priorities
-1. **Articles and small words** — especially missing articles ("at restaurant" → "at the restaurant") and zero-article contexts ("buy tickets" not "buy the tickets").
-2. **Tense consistency** — past simple for completed events ("I booked", "I checked", "I arrived"); present simple for current states ("I already miss", "I'm taking"); present perfect for ongoing states.
-3. **Natural collocations** — "on time" (not "at time"), "pay for", "in advance", "sore throat", "runny nose", "stay in bed".
+1. **Articles and small words** — missing articles ("at restaurant" → "at the restaurant") and zero-article contexts ("buy tickets", "good advice", "some medicine").
+2. **Tense consistency** — past simple for completed events; present simple for current states; "I'll" for immediate decisions ("I'll take both").
+3. **Natural collocations and functional phrases** — "on time", "pay for", "in advance", "How much do I owe you?", "sore throat", "runny nose", "stay in bed".
 
 ## Reserve Priorities
 - Verb forms, including third-person singular -s.
 - Prepositions in time expressions and longer sentences.
 - Expanding answers with a reason and a concrete example.
 - Reflexive pronoun discipline ("I felt happy" not "I felt myself happy").
+- Vowel contrast /ɑː/ vs /ʌ/ (launch vs lunch) — recurring pronunciation slip.
 
 ## Checkpoint Results
 | Checkpoint | Target date | Word count | Distinct error types | Vocabulary used without prompts | CEFR descriptor assessment | Pronunciation |
@@ -52,14 +55,17 @@
 
 ## Weekly Independent Input Log
 - Week of 2026-12-07: not yet recorded.
+- Week of 2026-12-14: not yet recorded.
+- Week of 2026-12-21: not yet recorded.
+- Week of 2026-12-28: not yet recorded.
 Record only actual activity, for example: "3 days — business podcast and two short technology videos."
 
 ## Next Actions
 1. Complete the baseline diagnostic using the fixed two-minute prompt.
-2. Review Batch A items on 2026-12-11 (Stage 2); Batch B due 2026-12-12; Batch C activates 2026-12-12.
+2. Review Batch C on 2027-01-01; Batches D and E on 2027-01-01; Batch F (Lesson 06 items) on 2027-01-01.
 3. Recycle the three active priorities in spontaneous speech.
-4. Consider activating Lesson 06 health/travel vocabulary (in advance, sore throat, runny nose, prescribed) as a future batch within the weekly limit.
-5. Maintain Russian-cue / English-response format and one-word-at-a-time review rounds per learner preference.
+4. Activate Batch F from Lesson 06 health/travel vocabulary (5 items, Stage 1).
+5. Maintain Russian-cue / English-response format, one-word-at-a-time review rounds, and single-word-only responses to translation requests per learner preference.
 
 ## Repository Structure
 - Detailed lesson records: LESSONS/
